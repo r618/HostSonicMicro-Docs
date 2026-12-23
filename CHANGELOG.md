@@ -5,6 +5,7 @@
 	- updated landscape mode
 	- changed buttons heights + labels
 	- plugins' views have fullscreen toggle in landscape
+- plugins' views: added all parameters list as faders via **⋯** -> **Show Parameters** - lists all adjustable parameters of a plugin, with live values
 - Audio File track source: load audio from videos (MOV, MP4, M4V) in Files or Photos; audio saved in app's Documents/Audio Files with session
 
 

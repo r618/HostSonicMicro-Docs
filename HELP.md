@@ -11,6 +11,8 @@
 
 - Each slot hosts a compatible AUv3 or AUv2 plug-in of its type (MIDI processor, instrument, effect).
 
+- **Parameters as faders**: in an open plug-in, **⋯** → **Show Parameters** lists everything adjustable as faders, switches and menus; **Show Plug-in** switches back. Plug-ins without their own interface always open this list.
+
 - **Assign** below the pages maps any loaded plug-in parameter to one of the four macro sliders.
 
 - Tap the session name (top left) to rename, save, load or delete sessions. A saved session includes all plug-ins, their state and presets, and macro assignments.
