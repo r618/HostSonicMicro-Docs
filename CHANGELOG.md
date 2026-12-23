@@ -1,3 +1,8 @@
+## 1.3.0
+- plugins browser: un/favorite plugins
+- plugins browser: added sort criteria - sort by Name, Company, Recent and Favorite state
+
+
 ## 1.2.0, .1
 - added "MIDI matrix" functionality: one MIDI generator can drive seveal tracks/lanes: **MIDI from** another track, **CH** channel filter (1-16) per track, e.g. GM drums on ch 10 and parts on ch 1-3 on their own instruments and mixer strips etc.
 - fixed MIDI gen+consume: third-party instruments could stay silent behind a MIDI processor that runs at another sample rate, or behind a MIDI file slot; all MIDI processors now run under updaed renderer
