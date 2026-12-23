@@ -77,8 +77,9 @@ The host sends the MPE zone and pitch range configuration. If the instrument nee
 
 ## Audio files
 
-- To use an audio file as a track source: tap the waveform icon → **Audio File** → **Choose Audio File…**. Any format the system can decode works (WAV, AIFF, CAF, MP3, AAC/M4A, ALAC, FLAC).
+- To use an audio file as a track source: tap the waveform icon → **Audio File** → **Choose Audio, Video or MIDI File…**. Any format the system can decode works (WAV, AIFF, CAF, MP3, AAC/M4A, ALAC, FLAC).
 - The file is copied to **Documents/Audio Files** and decoded to memory, up to 256 MB decoded (about 12 min stereo at 44.1 kHz). Other rates are resampled to the session rate; mono plays on both channels; only the first two of more channels are used.
+- **Videos** (MOV, MP4, M4V) work too, from Files or with **Choose Video from Photos…**. Only the audio is kept, as M4A or WAV without quality loss, in the same **Audio Files** folder.
 - **MIDI files** (Standard MIDI File `.mid`/`.midi`/`.kar`) are picked the same way and play through a General MIDI sound bank: all 16 channels, program and tempo changes, drums on channel 10.
   - The sound bank is GeneralUser GS by S. Christian Collins. It ships with the app, sounds the same on all platforms, and is free to use, private or commercial.
   - The file is rendered to stereo once (44.1 kHz) when chosen or when a session loads it, then behaves like any audio file: waveform, playhead, Start, Loop and transport.

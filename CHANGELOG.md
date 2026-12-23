@@ -5,6 +5,7 @@
 	- updated landscape mode
 	- changed buttons heights + labels
 	- plugins' views have fullscreen toggle in landscape
+- Audio File track source: load audio from videos (MOV, MP4, M4V) in Files or Photos; audio saved in app's Documents/Audio Files with session
 
 
 ## 1.2.0, .1
