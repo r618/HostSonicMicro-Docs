@@ -1,9 +1,13 @@
-## 1.1.1
-- UI facelift
+## 1.2.0, .1
+- added "MIDI matrix" functionality: one MIDI generator can drive seveal tracks/lanes: **MIDI from** another track, **CH** channel filter (1-16) per track, e.g. GM drums on ch 10 and parts on ch 1-3 on their own instruments and mixer strips etc.
+- fixed MIDI gen+consume: third-party instruments could stay silent behind a MIDI processor that runs at another sample rate, or behind a MIDI file slot; all MIDI processors now run under updaed renderer
 - MIDI files audio playback:
 	- improved (replaced) offline audio render
 	- overcomes previous voices limit
 	- played back in realtime, so e.g. now follows host's tempo
+- built-in **GM Synth** instrument in the instrument list: General MIDI with the bundled GeneralUser GS bank, all 16 channels, drums on ch 10
+- added fifth track/lane (session saved with 4 tracks load with empty fifth track)
+- UI facelift
 
 ## 1.1.0
 - + Reset to Start button beside Play/Pause/Resume
