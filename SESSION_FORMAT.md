@@ -121,7 +121,7 @@ Slots are addressed by **slot paths**: `track1.slot1` … `track4.slot6`, `sendA
 | Key | Type | Meaning |
 |---|---|---|
 | `name`, `manufacturer` | string | Display names, for people and for finding a replacement. |
-| `component` | object | The Audio Unit's `AudioComponentDescription`. `type`, `subtype` and `manufacturer` are four-character codes as text (`"aumu"`), or `"0x"` plus 8 hex digits when a code is not printable. `flags` and `flagsMask` are integers. Inter-App Audio apps have type `"auri"` or `"aurg"` and no state file. |
+| `component` | object | The Audio Unit's `AudioComponentDescription`. `type`, `subtype` and `manufacturer` are four-character codes as text (`"aumu"`), or `"0x"` plus 8 hex digits when a code is not printable. `flags` and `flagsMask` are integers. Inter-App Audio apps have type `"auri"`, `"aurg"`, `"aurx"` or `"aurm"` and no state file. |
 | `preset` | object | Optional. The preset selected in the host's preset menu: `number` and `name`. The actual sound is in the state file. |
 | `stateFile` | string | Optional. The `.aupreset` file in this folder. When it is missing, the plug-in loads with its defaults. |
 

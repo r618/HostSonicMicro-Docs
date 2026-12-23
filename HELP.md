@@ -11,14 +11,13 @@
 
 - Each slot hosts a compatible AUv3 or AUv2 plug-in of its type (MIDI processor, instrument, effect).
 
-- **Inter-App Audio (IAA)** instruments and generators (iOS/iPadOS) are listed with **(IAA)** after the name. **Open App** in the slot switches to the app. Limitations of IAA:
+- **Inter-App Audio (IAA)** instruments, generators and effects (iOS/iPadOS) are listed with **(IAA)** after the name. **Open App** in the slot switches to the app. Limitations of IAA:
   - sounds, presets and parameters are set in the app only; a session reconnects the app, but does not save or restore its sound
-  - an app can be used on one track at a time
+  - an app can be used in one slot at a time (tracks, sends and master together)
   - iOS can close the app at any time; the slot then shows **Unavailable**, load the app again
   - removing the app from a track or quitting HostSonic can close it too; save your sound in the app first
   - if an app does not respond (after about 20 s), open it once yourself and load it again; some apps need this after they were closed
   - some apps are silent until a sound is chosen or started in them
-  - IAA effects are not supported yet
 
 - **Parameters as faders**: in an open plug-in, **⋯** → **Show Parameters** lists everything adjustable as faders, switches and menus; **Show Plug-in** switches back. Plug-ins without their own interface always open this list.
 

@@ -6,7 +6,7 @@
 	- changed buttons heights + labels
 	- plugins' views have fullscreen toggle in landscape
 - plugins' views: added all parameters list as faders via **⋯** -> **Show Parameters** - lists all adjustable parameters of a plugin, with live values
-- added Inter-App Audio (IAA) instruments and generators on iOS/iPadOS, with **Open App**; limitations: one track per app, app's sound/presets/parameters are not saved with session
+- added Inter-App Audio (IAA) instruments, generators and effects on iOS/iPadOS, with **Open App**; limitations: one slot per app, app's sound/presets/parameters are not saved with session
 - Audio File track source: load audio from videos (MOV, MP4, M4V) in Files or Photos; audio saved in app's Documents/Audio Files with session
 
 
