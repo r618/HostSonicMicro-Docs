@@ -1,6 +1,10 @@
 ## 1.3.0
 - plugins browser: un/favorite plugins
 - plugins browser: added sort criteria - sort by Name, Company, Recent and Favorite state
+- layout updated for more space:
+	- updated landscape mode
+	- changed buttons heights + labels
+	- plugins' views have fullscreen toggle in landscape
 
 
 ## 1.2.0, .1
