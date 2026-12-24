@@ -53,11 +53,27 @@ The host requests a 256-frame I/O buffer. Processing and recording are stereo.
 
 ## MIDI files in processor slots
 
-Tap the notes icon on either MIDI processor slot and choose **Choose MIDI File…**. The file takes the place of that slot's plug-in. It sends notes and channel messages to the next processor, to the instrument and MIDI-enabled FX. MIDI from an earlier processor or MIDI input passes through.
+Tap the notes icon on either MIDI processor slot, then **Choose MIDI File…**. The file takes the place of that slot's plug-in. It sends notes and channel messages to the next processor, to the instrument and MIDI-enabled FX. MIDI from an earlier processor or MIDI input passes through.
 
 Playback follows the host transport and tempo; the file's tempo map is ignored. **Loop** is on by default. The file's ellipsis menu turns Loop off (the current pass finishes), bypasses playback, picks another file or removes it. The file and its Loop setting are saved with the session. Files share the **Documents/Audio Files** library with audio files. No sound bank is used here; load an instrument to hear the notes.
 
 See below for MIDI audio playback.
+
+## Step sequencer
+
+Tap the notes icon on either MIDI processor slot and choose **Step Sequencer**. It plays up to 16 steps of 8 notes into the next processor, the instrument and MIDI-enabled FX, like a MIDI file in that slot.
+
+- Tap the slot to open the grid. Tap a step to switch it, or drag across steps. Changes are heard at once.
+- Switch to **Velocity** and drag a step up or down to make it louder or softer (1–127, new steps start at 100). The bar in a step shows its velocity.
+- **Notes** sets all rows and the channel. Tap a row's name to change its note.
+  - For synths, on channel 1: **C Major** and **Bass** (C minor, two octaves lower).
+  - For drum machines, on channel 10: **GM Drums**, **Ruismaker**, **Ruismaker FM**, **EGDR909**, **ELECTRIBE Wave** and **Axon 2/3**.
+  - Turn GM Keymap off in Ruismaker and Ruismaker FM. FM has six drums and Axon seven, so their last rows are spare. On ELECTRIBE Wave set MIDI In Mode to Advanced.
+- **Rate** is the length of a step: 1/8, 1/16 or 1/32. Steps follow the host transport and tempo.
+- **Length** is the number of steps before the pattern repeats, 1–16. Steps beyond it are kept and come back when you make it longer.
+- **Gate** is how long a note is held: 10% is short, 100% lasts until the next step.
+- **Swing** plays every second step late, by up to half a step. 33% is a triplet feel.
+- The pattern is saved with the session. **⋯** bypasses or removes the sequencer.
 
 ## MPE pads
 

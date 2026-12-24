@@ -112,8 +112,9 @@ The rack layout is fixed. The app rejects a file with a different number of trac
 | `kind` | string | `midi`, `instrument` or `audio`. Fixed by position; written for readers. |
 | `bypassed` | boolean | |
 | `receivesMIDI` | boolean | Optional. An audio effect that also receives the track's MIDI. |
-| `plugin` | object | Absent for an empty slot or a MIDI file slot. |
+| `plugin` | object | Absent for an empty slot, a MIDI file slot or a step sequencer slot. |
 | `midiFile` | object | Optional, for either MIDI slot instead of `plugin`: `fileName` (name in **Audio Files**) and `loops` (boolean, defaults to `true`). Events follow the host tempo and transport and enter the next MIDI processor or instrument/MIDI-enabled FX. Incoming MIDI passes through. |
+| `stepSequence` | object | Optional, for either MIDI slot instead of `plugin` or `midiFile`: `rows` (8 objects with `note`, 0–127, and `steps`, 16 characters, `x` for a step that plays; optional `velocities`, 16 numbers, 1–127 for the steps that play, without it they are 100), `rate` (`1/8`, `1/16` or `1/32`), `channel` (1–16), `length` (steps before the pattern repeats, 1–16, defaults to 16), `gate` (note length in percent of the time to the next step, 1–100, defaults to 50) and `swing` (delay of every second step in percent of a step, 0–50, defaults to 0). |
 
 Slots are addressed by **slot paths**: `track1.slot1` … `track4.slot6`, `sendA`, `sendB`, `master1`, `master2`. Positions are 1-based.
 
