@@ -96,9 +96,10 @@ The rack layout is fixed. The app rejects a file with a different number of trac
 | Key | Type | Meaning |
 |---|---|---|
 | `name` | string | Track name, may be empty. |
-| `source` | string | `instrument`, `audioInput` (system audio input), `linkAudio` or `audioFile`. An audio source replaces the instrument slot, so slot 3 is then empty. |
+| `source` | string | `instrument`, `audioInput` (system audio input), `linkAudio`, `audioFile` or `pluginOutput`. An audio source replaces the instrument slot, so slot 3 is then empty. |
 | `linkAudio` | object | When `source` is `linkAudio`: Ableton Link Audio channel, as `peer` and `channel` names plus `peerID` and `channelID`. |
 | `audioFile` | object | When `source` is `audioFile`: `file` (file name in the **Audio Files** folder; an audio file or a Standard MIDI File such as `.mid`), `startSeconds` (where playback starts from a stopped transport), `loops` (boolean). |
+| `pluginOutput` | object | When `source` is `pluginOutput`: `track` (number of the instrument's track, 1–5), `output` (the instrument's output; 1 is the main one, so 2 or higher) and `name` (shown while the instrument is not loaded). |
 | `level` | number | Fader position, 0–1. Gain in dB is `level × 60 − 60`; `0` is silence. |
 | `muted`, `solo` | boolean | |
 | `sendA`, `sendB` | number | Send amount as linear gain, 0–1. |

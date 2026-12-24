@@ -7,6 +7,7 @@
 	- plugins' views have fullscreen toggle in landscape
 - plugins' views: added all parameters list as faders via **⋯** -> **Show Parameters** - lists all adjustable parameters of a plugin, with live values
 - added Inter-App Audio (IAA) instruments, generators and effects on iOS/iPadOS, with **Open App**; limitations: one slot per app, app's sound/presets/parameters are not saved with session
+- multi-out support: added **Plug-in Output** track source: play further outputs of a multi-output instrument on other tracks, each with own FX, sends and mixer strip
 - Audio File track source: load audio from videos (MOV, MP4, M4V) in Files or Photos; audio saved in app's Documents/Audio Files with session
 
 

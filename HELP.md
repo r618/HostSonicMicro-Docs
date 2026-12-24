@@ -1,7 +1,7 @@
 
 ## Overview
 
-- There are four tracks each with up to two MIDI processors/generators, one source (instrument, device input, Link Audio or audio file) and up to three audio effects.
+- There are five tracks each with up to two MIDI processors/generators, one source (instrument, device input, another instrument's output, Link Audio or audio file) and up to three audio effects.
 
 - Device input uses the system default input. It runs through the track's FX and is included in recordings and History Machine.
 
@@ -84,6 +84,13 @@ The host sends the MPE zone and pitch range configuration. If the instrument nee
 - Tempo syncs once Link is enabled.
 - To receive audio, pick a discovered Link Audio stream in the track's audio source picker.
 - To send the final mix, turn on **Share Main Mix** under **Link Audio Output**.
+
+## Plug-in outputs / multi-out support
+Some instruments, e.g. drum machines, have several audio outputs. The instrument's own track plays the main one; other tracks can play the rest:
+- On an empty track, tap the waveform icon → **Plug-in Output** and pick an output of loaded instrument, e.g. **#1 Drums · Kick**. The track then has its own FX, sends, fader, mute and solo.
+- Choose what goes to which output in the instrument itself.
+- Muting the instrument's track leaves its other outputs playing; bypassing the instrument silences all of them.
+- Mono and stereo outputs are supported. IAA apps have one output only.
 
 ## Audio files
 
