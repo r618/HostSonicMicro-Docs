@@ -5,11 +5,13 @@
 	- updated landscape mode
 	- changed buttons heights + labels
 	- plugins' views have fullscreen toggle in landscape
-- plugins' views: added all parameters list as faders via **⋯** -> **Show Parameters** - lists all adjustable parameters of a plugin, with live values
-- added Inter-App Audio (IAA) instruments, generators and effects on iOS/iPadOS, with **Open App**; limitations: one slot per app, app's sound/presets/parameters are not saved with session
-- multi-out support: added **Plug-in Output** track source: play further outputs of a multi-output instrument on other tracks, each with own FX, sends and mixer strip
-- Audio File track source: load audio from videos (MOV, MP4, M4V) in Files or Photos; audio saved in app's Documents/Audio Files with session
 
+- plugins' views: added all parameters list as faders via **⋯** -> **Show Parameters** - lists all adjustable parameters of a plugin, with live values
+
+- added Inter-App Audio (IAA) instruments, generators and effects on iOS/iPadOS, with **Open App**; limitations: one slot per app, app's sound/presets/parameters are not saved with session
+
+- multi-out support: added **Plug-in Output** track source: play further outputs of a multi-output instrument on other tracks, each with own FX, sends and mixer strip
+	- Audio File track source: load audio from videos (MOV, MP4, M4V) in Files or Photos; audio saved in app's Documents/Audio Files with session
 
 ## 1.2.0, .1
 - added "MIDI matrix" functionality: one MIDI generator can drive seveal tracks/lanes: **MIDI from** another track, **CH** channel filter (1-16) per track, e.g. GM drums on ch 10 and parts on ch 1-3 on their own instruments and mixer strips etc.
