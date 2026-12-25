@@ -83,7 +83,7 @@ Sessions/
 | `createdWith` | string | App name and version that wrote the file. Informational. |
 | `tempo` | number | Beats per minute, 20–999. |
 | `transport` | object | `playing` and `paused` (booleans), `beat` (number, playhead position in beats). |
-| `tracks` | array | Exactly 4 tracks. |
+| `tracks` | array | Five tracks. Older four-track sessions load with an empty fifth track. |
 | `sends` | array | Exactly 2 slots: send A and send B effects. |
 | `master` | array | Exactly 2 slots: master insert effects, in processing order. |
 | `macros` | array | Exactly 4 macros. |
@@ -103,6 +103,9 @@ The rack layout is fixed. The app rejects a file with a different number of trac
 | `level` | number | Fader position, 0–1. Gain in dB is `level × 60 − 60`; `0` is silence. |
 | `muted`, `solo` | boolean | |
 | `sendA`, `sendB` | number | Send amount as linear gain, 0–1. |
+| `midiSources` | array | Other tracks to receive MIDI from (1–5). Tracks can forward MIDI. Feedback loops are blocked. Older files use a single `midiFrom` number. |
+| `ownMIDISlots` | boolean | Play MIDI slot output locally. Defaults to true. When false, MIDI In, pads and sends to other tracks stay active. |
+| `midiChannels` | array | Channels (1–16) for incoming tracks, or local slot output if no tracks are selected. Defaults to all. |
 | `slots` | array | Exactly 6 slots, in signal order: two MIDI processors, the instrument, then three audio effects. |
 
 ### Slot

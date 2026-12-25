@@ -49,7 +49,15 @@ The host requests a 256-frame I/O buffer. Processing and recording are stereo.
 - Select one **Destination** track; pads use the same destination. Other apps see the host as **HostSonic MIDI**.
 - The track's two MIDI processors run in order. Their output goes to the instrument and to every MIDI-capable Audio FX (`aumf`) with its **MIDI** checkbox on (off by default). All enabled destinations receive the same events.
 - Device input and Link Audio tracks can also use MIDI processors and MIDI-enabled FX, without an instrument. Example: select device input as the source, load a MIDI-capable FX, enable its **MIDI** checkbox, then load a MIDI processor.
-- Pads keep their **Through MIDI** / **Direct** choice. Direct skips the MIDI processors for pads only and sends to the instrument and MIDI-enabled FX.
+- **Through MIDI** runs pads through active processors. **Direct** skips processors on all layers.
+
+## MIDI from
+
+- In **Rack → MIDI from**, select one or more tracks.
+- With **Own MIDI slots** off, MIDI In and pads still play this track. Slot output goes only to other tracks (**Sends only**). Bypass a slot to stop it everywhere.
+- To layer instruments, set **MIDI input → Destination** to track 1. On tracks 2 and 3, select track 1 under **MIDI from**. Live MIDI, pads and track 1’s sequencer now play all three.
+- **CH** filters MIDI from the selected tracks. If none are selected, it filters local slot output.
+- To chain **1 → 2 → 3**, select track 1 on track 2, then track 2 on track 3. Dimmed tracks would create a feedback loop.
 
 ## MIDI files in processor slots
 

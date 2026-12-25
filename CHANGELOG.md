@@ -1,19 +1,28 @@
 ## 1.3.0
-- plugins browser: un/favorite plugins
-- plugins browser: added sort criteria - sort by Name, Company, Recent and Favorite state
-- layout updated for more space:
-	- updated landscape mode
-	- changed buttons heights + labels
-	- plugins' views have fullscreen toggle in landscape
+Plugins browser:
+	- un/favorite plugins
+	- added sorting fields - sort by Name, Company, Recent and Favorite state
+Layout updated for more space:
+	- updated respose to landscape mode
+	- changed buttons layout and heights+labels
+Plugin view:
+	- fullscreen toggle in landscape
+	- added all parameters list as faders via **⋯** -> **Show Parameters** - lists all adjustable parameters of a plugin, with live values
 
-- plugins' views: added all parameters list as faders via **⋯** -> **Show Parameters** - lists all adjustable parameters of a plugin, with live values
+IAA:
+	- added Inter-App Audio (IAA) instruments, generators and effects on iOS/iPadOS, with **Open App**; limitations: one slot per app, app's sound/presets/parameters are not saved with session
 
-- added Inter-App Audio (IAA) instruments, generators and effects on iOS/iPadOS, with **Open App**; limitations: one slot per app, app's sound/presets/parameters are not saved with session
+MIDI:
+	- added **Step Sequencer** in MIDI processor slots: up to 16 steps of 8 notes with velocity, gate and swing; notes for synths, GM drums, Ruismaker, Ruismaker FM, EGDR909, ELECTRIBE Wave and Axon 2/3
 
-- added **Step Sequencer** in MIDI processor slots: up to 16 steps of 8 notes with velocity, gate and swing; notes for synths, GM drums, Ruismaker, Ruismaker FM, EGDR909, ELECTRIBE Wave and Axon 2/3
+	- **MIDI from** supports multiple sources and chains such as 1 → 2 → 3. Feedback loops are blocked. MIDI In and pads still play the track with **Own MIDI slots** off.
 
-- multi-out support: added **Plug-in Output** track source: play further outputs of a multi-output instrument on other tracks, each with own FX, sends and mixer strip
-	- Audio File track source: load audio from videos (MOV, MP4, M4V) in Files or Photos; audio saved in app's Documents/Audio Files with session
+Multi-out instruments:
+	- added initial multi-out support; play outputs of a multi-output instrument on other tracks, each with own FX, sends and mixer strip
+	- use **Plug-in Output** as track source to connect an Output
+
+Audio File track source update:
+	- load audio from videos (MOV, MP4, M4V) in Files or Photos; audio saved in app's Documents/Audio Files with session
 
 ## 1.2.0, .1
 - added "MIDI matrix" functionality: one MIDI generator can drive seveal tracks/lanes: **MIDI from** another track, **CH** channel filter (1-16) per track, e.g. GM drums on ch 10 and parts on ch 1-3 on their own instruments and mixer strips etc.
