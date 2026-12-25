@@ -83,6 +83,13 @@ Tap the notes icon on either MIDI processor slot and choose **Step Sequencer**. 
 - **Swing** plays every second step late, by up to half a step. 33% is a triplet feel.
 - The pattern is saved with the session. **⋯** bypasses or removes the sequencer.
 
+## Pad hold
+
+Turn on **Hold** on the Pads page to keep notes playing: tap a pad to start it, tap it again to stop. Off by default, saved with the session.
+
+- Held notes keep playing on other pages and while a plug-in is open, so you can adjust a sound as you hear it.
+- Turning Hold off releases all held notes. So do Pause, Return to start, Panic, changing the MIDI destination or source, and adding, removing or bypassing a plug-in.
+
 ## MPE pads
 
 Turn on **MPE** on the Pads page to play an MPE instrument. Off by default, saved with the session. With MPE off, pads behave as normal single notes..

@@ -144,7 +144,7 @@ Values that can exceed 2^53 (`parameterAddress`, Link `peerID`/`channelID`) are 
 
 The app reads these keys and supplies defaults when they are missing. They describe this device rather than the music, so tools that convert sessions can drop them.
 
-`savedSession` (autosave only: the folder the current session belongs to), `sampleRate`, `transportSamplePosition`, `transportSampleRate`, `selectedTrack` (0-based), `page` (`Rack`, `Mixer`, `Pads`), `pageScrollOffsets`, `padsThroughMIDI`, `padsMPE`, `padPitchBendRange` (semitones), `midiInputTrack` (0-based), `midiInputSourceID`, `allNoteSources`, `syncSourceID`, `syncDestinationID`, `autoSyncInput`, `publicSyncOutput`, `shareLinkMainMix`, and `pluginWindows` (macOS plug-in window frames keyed by slot path).
+`savedSession` (autosave only: the folder the current session belongs to), `sampleRate`, `transportSamplePosition`, `transportSampleRate`, `selectedTrack` (0-based), `page` (`Rack`, `Mixer`, `Pads`), `pageScrollOffsets`, `padsThroughMIDI`, `padsMPE`, `padsHold`, `padPitchBendRange` (semitones), `midiInputTrack` (0-based), `midiInputSourceID`, `allNoteSources`, `syncSourceID`, `syncDestinationID`, `autoSyncInput`, `publicSyncOutput`, `shareLinkMainMix`, and `pluginWindows` (macOS plug-in window frames keyed by slot path).
 
 ## Recovering a session without the app
 

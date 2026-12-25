@@ -17,6 +17,8 @@ MIDI:
 
 	- **MIDI from** supports multiple sources and chains such as 1 → 2 → 3. Feedback loops are blocked. MIDI In and pads still play the track with **Own MIDI slots** off.
 
+	- Pads: added **Hold** - tap a pad to start a note, tap again to stop; held notes keep playing on other pages
+
 Sidechain support:
 	- track FX with a sidechain input can be set to listen to another track / device input: tap **Key** beside the effect and select a source; see **Help** for more
 
