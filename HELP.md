@@ -116,6 +116,14 @@ Some instruments, e.g. drum machines, have several audio outputs. The instrument
 - Muting the instrument's track leaves its other outputs playing; bypassing the instrument silences all of them.
 - Mono and stereo outputs are supported. IAA apps have one output only.
 
+## Sidechain
+
+- Load the effect with sidechain support in a track's **Audio FX** slot - if it has a sidechain input, a **Key** button appears beside its name.
+- Tap **Key** and choose the track to listen to, or **Device input**. The button then shows the source, e.g. **T1**. Choose **Off** to disconnect it.
+- Set the amount, e.g. threshold and ratio, in the effect itself. Some effects also need their sidechain turned on there.
+- Choices that would create a loop are not available. The source is saved with the session.
+- Sidechain works in track FX slots, not in the send and master slots.
+
 ## Audio files
 
 - To use an audio file as a track source: tap the waveform icon → **Audio File** → **Choose Audio, Video or MIDI File…**. Any format the system can decode works (WAV, AIFF, CAF, MP3, AAC/M4A, ALAC, FLAC).

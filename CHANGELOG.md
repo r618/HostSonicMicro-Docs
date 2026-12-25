@@ -17,6 +17,9 @@ MIDI:
 
 	- **MIDI from** supports multiple sources and chains such as 1 → 2 → 3. Feedback loops are blocked. MIDI In and pads still play the track with **Own MIDI slots** off.
 
+Sidechain support:
+	- track FX with a sidechain input can be set to listen to another track / device input: tap **Key** beside the effect and select a source; see **Help** for more
+
 Multi-out instruments:
 	- added initial multi-out support; play outputs of a multi-output instrument on other tracks, each with own FX, sends and mixer strip
 	- use **Plug-in Output** as track source to connect an Output
